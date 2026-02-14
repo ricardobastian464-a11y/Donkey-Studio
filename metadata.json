@@ -1,0 +1,7 @@
+{
+  "name": "Legacy Block Builder 2009",
+  "description": "A retro-inspired 3D level editor styled after the 2009-2012 era of classic block-building games. Features part placement, scaling, coloring, and a functional play mode with a blocky humanoid character.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
